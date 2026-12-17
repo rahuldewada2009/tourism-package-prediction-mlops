@@ -1,0 +1,49 @@
+{
+  "model_file": "best_tourism_model.joblib",
+  "decision_threshold": 0.51,
+  "numeric_features": [
+    "Age",
+    "CityTier",
+    "DurationOfPitch",
+    "NumberOfPersonVisiting",
+    "NumberOfFollowups",
+    "PreferredPropertyStar",
+    "NumberOfTrips",
+    "Passport",
+    "PitchSatisfactionScore",
+    "OwnCar",
+    "NumberOfChildrenVisiting",
+    "MonthlyIncome"
+  ],
+  "categorical_features": [
+    "TypeofContact",
+    "Occupation",
+    "Gender",
+    "ProductPitched",
+    "MaritalStatus",
+    "Designation"
+  ],
+  "best_params": {
+    "colsample_bytree": 0.7,
+    "learning_rate": 0.1,
+    "max_depth": 8,
+    "n_estimators": 300,
+    "subsample": 0.8
+  },
+  "cv_best_f1": 0.7901,
+  "test_metrics": {
+    "accuracy": 0.934,
+    "precision": 0.875,
+    "recall": 0.7677,
+    "f1": 0.8179,
+    "roc_auc": 0.9582
+  },
+  "library_versions": {
+    "scikit-learn": "1.6.1",
+    "xgboost": "2.1.4",
+    "pandas": "2.2.3",
+    "numpy": "2.2.6"
+  },
+  "mlflow_run_id": "d0cc631b50654f6ca2cf8065f84a163e",
+  "trained_at_utc": "2026-12-17T08:52:03+00:00"
+}
