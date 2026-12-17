@@ -1,0 +1,31 @@
+{
+  "dataset_name": "tourism",
+  "path": "tourism_project/data/tourism.csv",
+  "md5": "7734e09e49110883e0799c73575136d9",
+  "n_rows": 4128,
+  "n_columns": 21,
+  "target": "ProdTaken",
+  "schema": {
+    "Unnamed: 0": "int64",
+    "CustomerID": "int64",
+    "ProdTaken": "int64",
+    "Age": "float64",
+    "TypeofContact": "object",
+    "CityTier": "int64",
+    "DurationOfPitch": "float64",
+    "Occupation": "object",
+    "Gender": "object",
+    "NumberOfPersonVisiting": "int64",
+    "NumberOfFollowups": "float64",
+    "ProductPitched": "object",
+    "PreferredPropertyStar": "float64",
+    "MaritalStatus": "object",
+    "NumberOfTrips": "float64",
+    "Passport": "int64",
+    "PitchSatisfactionScore": "int64",
+    "OwnCar": "int64",
+    "NumberOfChildrenVisiting": "float64",
+    "Designation": "object",
+    "MonthlyIncome": "float64"
+  }
+}
