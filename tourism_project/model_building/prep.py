@@ -41,6 +41,9 @@ def main():
         df[col] = df[col].astype("string").str.strip()
     df["Gender"] = df["Gender"].replace({"Fe Male": "Female"})
     print("Fixed Gender label 'Fe Male' -> 'Female'")
+    # The data dictionary defines MaritalStatus as Single / Married / Divorced, so 'Unmarried' means Single
+    df["MaritalStatus"] = df["MaritalStatus"].replace({"Unmarried": "Single"})
+    print("Merged MaritalStatus 'Unmarried' -> 'Single'")
 
     # 3. Enforce numeric types (invalid entries become NaN and are imputed inside the model pipeline)
     for col in NUMERIC_FEATURES:
