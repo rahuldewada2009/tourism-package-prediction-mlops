@@ -1,6 +1,6 @@
 {
   "model_file": "best_tourism_model.joblib",
-  "decision_threshold": 0.51,
+  "decision_threshold": 0.41,
   "numeric_features": [
     "Age",
     "CityTier",
@@ -27,16 +27,16 @@
     "colsample_bytree": 0.7,
     "learning_rate": 0.1,
     "max_depth": 8,
-    "n_estimators": 300,
-    "subsample": 0.8
+    "n_estimators": 150,
+    "subsample": 1.0
   },
-  "cv_best_f1": 0.7901,
+  "cv_best_f1": 0.8076,
   "test_metrics": {
-    "accuracy": 0.934,
-    "precision": 0.875,
-    "recall": 0.7677,
-    "f1": 0.8179,
-    "roc_auc": 0.9582
+    "accuracy": 0.9452,
+    "precision": 0.8627,
+    "recall": 0.8516,
+    "f1": 0.8571,
+    "roc_auc": 0.9657
   },
   "library_versions": {
     "scikit-learn": "1.6.1",
@@ -44,6 +44,6 @@
     "pandas": "2.2.3",
     "numpy": "2.2.6"
   },
-  "mlflow_run_id": "d0cc631b50654f6ca2cf8065f84a163e",
-  "trained_at_utc": "2026-12-17T08:52:03+00:00"
+  "mlflow_run_id": "3bb581a573c7465aa9c3fb1e935fb8e4",
+  "trained_at_utc": "2026-12-19T09:52:48+00:00"
 }
